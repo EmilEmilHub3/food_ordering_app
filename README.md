@@ -1,17 +1,31 @@
-# food_ordering_app
+# Food Ordering App
 
-A new Flutter project.
+Flutter frontend for a simple food ordering application.
 
-## Getting Started
+The app displays dishes from a NestJS backend, shows dish images from the backend, supports category filtering, and allows users to add dishes to a shopping cart.
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- View food menu
+- Filter dishes by category
+- Load dishes from backend API
+- Load images from backend static files
+- Add dishes to cart
+- Remove dishes from cart
+- Place order and clear cart
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Tech Stack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- HTTP package
+- NestJS backend API
+
+## Backend Requirement
+
+The NestJS backend must be running before starting the Flutter app.
+
+Expected backend endpoints:
+
+```text
+GET http://localhost:3000/dishes
